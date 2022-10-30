@@ -16,4 +16,4 @@ Started some **very basic** coding in Prolog (The world model etc):
 
 Hoping to make everything available when development is at a steady state including all software + robot breadboard/PCB designs + 3d printed .STL files.
 
-You can see what the end effect may be under SWARM - the netlogo simulation.
+You can see what the end effect may be under [SWARM](https://github.com/woofwoof/SWARM) - the netlogo simulation.
